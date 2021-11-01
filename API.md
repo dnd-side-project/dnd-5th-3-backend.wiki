@@ -6,6 +6,8 @@
   - [댓글](https://moomool.shop/docs/comment.html)
   - [투표](https://moomool.shop/docs/posts.html)
   - [이모지](https://moomool.shop/docs/emoji.html)
+  - [마이페이지](https://moomool.shop/docs/mypage.html)
+  - [공지사항](https://moomool.shop/docs/notice.html)
 - RestDocs에 대해 알아보고 싶다면?
   - [RestDocs 공식 문서 보러가기](https://docs.spring.io/spring-restdocs/docs/2.0.5.RELEASE/reference/html5/)
   - [우아한형제들 기술 블로그](https://techblog.woowahan.com/2597/)
@@ -13,5 +15,4 @@
 ## 프리뷰
 ![member](https://user-images.githubusercontent.com/59433441/139677576-12466236-0f7e-4e4f-a427-b485b6f99828.png)
 ![post](https://user-images.githubusercontent.com/59433441/139677237-a06789e1-159d-45f7-9a7f-8dba742b8f45.png)
-![vote](https://user-images.githubusercontent.com/59433441/139677253-33b00d40-4dd8-40a8-af01-90e2693c67b9.png)
 ![comment](https://user-images.githubusercontent.com/59433441/139677586-0fa732d2-1960-4543-abbc-54d09232813d.png)
