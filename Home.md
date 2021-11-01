@@ -1,4 +1,4 @@
-# MooMool
+### MooMool
 
 <p>
     <img src="https://img.shields.io/github/issues-pr-closed/dnd-side-project/dnd-5th-3-backend?color=blueviolet"/>
@@ -13,3 +13,9 @@
 Moomool(무물)의 백앤드 API 서버 레포지토리 입니다.
 
 > Play 스토어 : https://play.google.com/store/apps/details?id=com.moo.mool
+
+### 팀원
+|디자이너   |안드로이드|백엔드|
+|---------|----|-----|
+|권혁률(팀장)|김영민|강성효|
+|장아형     |허동준|권준원|
