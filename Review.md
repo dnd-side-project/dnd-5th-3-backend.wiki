@@ -15,14 +15,14 @@
     1. pr 제목은 `Discussion#번호`로 한다.
 
 ### 리뷰 방법
-
-- 제목은 `[리뷰] 파일이름#시작라인-종료라인` 으로 한다.
+- 코드 리뷰 카테고리를 이용한다.
+- 제목은 `파일이름#시작라인-종료라인` 으로 한다.
 - 내용에는 코드 내용과 리뷰 내용을 작성한다.
 
 ### 질문 방법
-
-- 제목은 `[질문] 질문 이름` 으로 한다.
+- 질문 카테고리를 이용한다.
+- 제목은 `질문 이름` 으로 한다.
 - 내용에는 질문 내용을 작성한다.
 
-### 리뷰 현황
-코드 리뷰 현황은 [Discussions 탭](https://github.com/dnd-side-project/dnd-5th-3-backend/discussions)을 확인해주세요!
+### 리뷰 및 질문 현황
+리뷰 및 질문 현황은 [Discussions 탭](https://github.com/dnd-side-project/dnd-5th-3-backend/discussions)을 확인해주세요!
