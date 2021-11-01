@@ -29,5 +29,5 @@ setup: 프로젝트 설정 변경
 
 `review`
 - 코드 리뷰용 브랜치
-- 리뷰를 반영한 코드는 develop 브랜치로 pr
+- 리뷰를 반영한 코드는 develop 브랜치로 PR
 - review/#{이슈번호}
