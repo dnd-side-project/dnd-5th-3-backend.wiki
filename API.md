@@ -12,8 +12,8 @@
 
 ## 프리뷰
 <div>
-  <img height="400" src="https://user-images.githubusercontent.com/59433441/139677157-d104eb98-5144-476f-b48e-b0e9d5d69870.png">
-  <img height="400" src="https://user-images.githubusercontent.com/59433441/139677237-a06789e1-159d-45f7-9a7f-8dba742b8f45.png">
-  <img height="400" src="https://user-images.githubusercontent.com/59433441/139676990-be64a939-21ce-4551-8c48-b5a057a5a272.png">
-  <img height="400" src="https://user-images.githubusercontent.com/59433441/139677253-33b00d40-4dd8-40a8-af01-90e2693c67b9.png">
+  <img height="750" src="https://user-images.githubusercontent.com/59433441/139677157-d104eb98-5144-476f-b48e-b0e9d5d69870.png">
+  <img height="750" src="https://user-images.githubusercontent.com/59433441/139677237-a06789e1-159d-45f7-9a7f-8dba742b8f45.png">
+  <img height="750" src="https://user-images.githubusercontent.com/59433441/139676990-be64a939-21ce-4551-8c48-b5a057a5a272.png">
+  <img height="750" src="https://user-images.githubusercontent.com/59433441/139677253-33b00d40-4dd8-40a8-af01-90e2693c67b9.png">
 </div>
