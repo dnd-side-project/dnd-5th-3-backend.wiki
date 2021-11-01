@@ -11,9 +11,7 @@
   - [우아한형제들 기술 블로그](https://techblog.woowahan.com/2597/)
 
 ## 프리뷰
-<div>
-  <img height="750" src="https://user-images.githubusercontent.com/59433441/139677157-d104eb98-5144-476f-b48e-b0e9d5d69870.png">
-  <img height="750" src="https://user-images.githubusercontent.com/59433441/139677237-a06789e1-159d-45f7-9a7f-8dba742b8f45.png">
-  <img height="750" src="https://user-images.githubusercontent.com/59433441/139676990-be64a939-21ce-4551-8c48-b5a057a5a272.png">
-  <img height="750" src="https://user-images.githubusercontent.com/59433441/139677253-33b00d40-4dd8-40a8-af01-90e2693c67b9.png">
-</div>
+![member](https://user-images.githubusercontent.com/59433441/139677576-12466236-0f7e-4e4f-a427-b485b6f99828.png)
+![post](https://user-images.githubusercontent.com/59433441/139677237-a06789e1-159d-45f7-9a7f-8dba742b8f45.png)
+![vote](https://user-images.githubusercontent.com/59433441/139677253-33b00d40-4dd8-40a8-af01-90e2693c67b9.png)
+![comment](https://user-images.githubusercontent.com/59433441/139677586-0fa732d2-1960-4543-abbc-54d09232813d.png)
