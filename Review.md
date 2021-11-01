@@ -25,4 +25,4 @@
 - 내용에는 질문 내용을 작성한다.
 
 ### 리뷰 및 질문 현황
-리뷰 및 질문 현황은 [Discussions 탭](https://github.com/dnd-side-project/dnd-5th-3-backend/discussions)을 확인해주세요!
+리뷰 및 질문 현황은 [Discussions](https://github.com/dnd-side-project/dnd-5th-3-backend/discussions)탭을 확인해주세요!
