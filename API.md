@@ -8,7 +8,7 @@
   - [이모지](https://moomool.shop/docs/emoji.html)
   - [마이페이지](https://moomool.shop/docs/mypage.html)
   - [공지사항](https://moomool.shop/docs/notice.html)
-- RestDocs에 대해 알아보고 싶다면?
+- RestDocs 참고글
   - [RestDocs 공식 문서](https://docs.spring.io/spring-restdocs/docs/2.0.5.RELEASE/reference/html5/)
   - [우아한형제들 기술 블로그](https://techblog.woowahan.com/2597/)
 
