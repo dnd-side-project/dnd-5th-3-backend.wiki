@@ -31,3 +31,8 @@ setup: 프로젝트 설정 변경
 - 코드 리뷰용 브랜치
 - 리뷰를 반영한 코드는 develop 브랜치로 PR
 - review/#{이슈번호}
+
+`refactor`
+- 리팩토링 브랜치
+- 수정한 코드는 develop 브랜치로 PR
+- refactor/#{이슈번호}
